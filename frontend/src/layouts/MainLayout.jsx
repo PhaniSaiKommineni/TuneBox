@@ -1,0 +1,17 @@
+
+import { Outlet } from "react-router-dom";
+import Sidebar from "../components/SideBar";
+
+function MainLayout() {
+    return (
+        <div className="min-h-screen bg-[#101014] text-white flex flex-col md:flex-row">
+            <Sidebar />
+
+            <main className="flex-1 min-w-0 p-5 md:p-8 pb-40">
+                <Outlet />
+            </main>
+        </div>
+    );
+}
+
+export default MainLayout;
