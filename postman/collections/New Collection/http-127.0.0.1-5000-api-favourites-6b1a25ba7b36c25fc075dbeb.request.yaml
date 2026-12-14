@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://127.0.0.1:5000/api/favourites/6b1a25ba7b36c25fc075dbeb
+description: ""
+url: http://127.0.0.1:5000/api/favourites/6b1a25ba7b36c25fc075dbeb
+method: POST
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ov9}}"
+order: 2000

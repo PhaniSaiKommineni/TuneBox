@@ -1,0 +1,29 @@
+$kind: http-request
+name: http://127.0.0.1:5000/api/songs
+description: ""
+url: http://127.0.0.1:5000/api/songs
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"album\": \"%\",\r
+
+    \    \"artist\": \"Ed Sheeran\",\r
+
+    \    \"audio_url\": \"/api/songs/audio/3af8407e3ed14df694f29941bdaebacc.mp3\",\r
+
+    \    \"cover_url\": \"/api/songs/covers/b6fcc6e801134706b84c8171d5ec2ad1.jpg\",\r
+
+    \    \"created_at\": \"2026-12-09T12:59:18.583000\",\r
+
+    \    \"downloads_enabled\": false,\r
+
+    \    \"genre\": \"Pop\",\r
+
+    \    \"id\": \"6b1950a625156c2dc16db63c\",\r
+
+    \    \"title\": \"Perfect\"\r
+
+    }"
+order: 1000
