@@ -19,13 +19,13 @@ app.register_blueprint(favourites_bp, url_prefix="/api/favourites")
 app.register_blueprint(playlists_bp,url_prefix = "/api/playlists")
 app.register_blueprint(profile_bp,url_prefix = "/api/profile")
 
-@app.route("/")
-def home():
-    return jsonify({"message":"Welcome to TuneBox API"})
+# @app.route("/")
+# def home():
+#     return jsonify({"message":"Welcome to TuneBox API"})
 
-@app.route("/api/health")
-def health():
-    return jsonify({"status":"Success","message":"TuneBox API is running"})
+# @app.route("/api/health")
+# def health():
+#     return jsonify({"status":"Success","message":"TuneBox API is running"})
 
 if __name__ == "__main__":
     app.run(debug=True,port=5000)
