@@ -251,9 +251,3 @@ For normal local development, run both servers at the same time:
 
 Start MongoDB before using the application.
 
-## Important Notes
-
-- Do not share JWT tokens, passwords, or the backend `.env` file.
-- Do not commit real secret keys to source control.
-- Keep the backend upload directories available so stored audio and cover image paths continue to work.
-- The commands and local addresses above describe the development setup. A production deployment will require production-grade configuration, secrets, hosting, and server settings.
